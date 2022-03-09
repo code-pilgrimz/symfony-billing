@@ -2,3 +2,4 @@
 - off-by-one, fixed
 - minor wording
 - TODO clean this
+- left a note for myself
