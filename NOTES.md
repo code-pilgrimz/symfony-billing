@@ -5,3 +5,4 @@
 - left a note for myself
 - tidy up
 - tidy up
+- check perf here
