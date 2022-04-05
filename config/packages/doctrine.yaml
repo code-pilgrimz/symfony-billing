@@ -5,3 +5,4 @@ doctrine:
     auto_generate_proxy_classes: true
     auto_mapping: true
 # tidy up
+# left a note for myself
