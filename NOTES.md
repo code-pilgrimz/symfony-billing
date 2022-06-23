@@ -29,3 +29,4 @@
 - left a note for myself
 - left a note for myself
 - minor wording
+- check perf here
