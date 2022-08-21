@@ -38,3 +38,4 @@
 - minor wording
 - revisit later
 - tidy up
+- off-by-one, fixed
