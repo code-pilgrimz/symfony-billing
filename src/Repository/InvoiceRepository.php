@@ -22,3 +22,4 @@ class InvoiceRepository extends ServiceEntityRepository
         $this->getEntityManager()->flush();
     }
 }
+// wip: audit-trail
